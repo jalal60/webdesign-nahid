@@ -1,0 +1,34 @@
+/* Header section Start*/
+.header-section{
+    padding: 30px 0;
+    .header-main{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        nav{
+            ul{
+                li{
+                    display: inline-block;
+                    margin: 0 15px;
+                    a{
+                        font-family: $font-inter;
+                        font-size: 18px;
+                        font-weight: 500;
+                        color:$black-color;
+                        &:hover{
+                            color: $primary-color;
+                        }
+                        i{
+                            font-size: 10px;
+                            position: relative;
+                            top:-2px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+}
+/* Header section End*/
+

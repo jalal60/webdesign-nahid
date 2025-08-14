@@ -1,0 +1,1 @@
+sass --watch F:\HTML-WORKSPACE\Nahid-simple\assets\sass\style.scss:F:\HTML-WORKSPACE\Nahid-simple\assets\css\style.css

@@ -1,0 +1,52 @@
+/* Country section Start*/
+.country-section{
+ padding-top: 120px;
+ .country-main{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    .country-item{
+        background: $bg-color1;
+        border-radius: 20px;
+        width: 33%;
+         overflow: hidden;
+         transition: all linear 0.3s;
+            img{
+                width: 100%;
+                
+            }
+        .text{
+            padding: 30px;
+            .theme-btn{
+                margin-top: 30px;
+            }
+            .title-box{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-bottom: 20px;
+                a{
+                    color: $black-color;
+                    &:hover{
+                        color: $primary-color;
+                    }
+                }
+                .price{
+                    font-family: $font-space;
+                    font-size: 25px;
+                    line-height: 28px;
+                    font-weight: 700;
+                    color: $black-color;
+                    span{
+                        color: $primary-color;
+                    }
+                }
+            }
+        }
+        &:hover{
+                transform: translateY(10px);     
+        }
+    }
+ }
+}
+/* Country section End*/

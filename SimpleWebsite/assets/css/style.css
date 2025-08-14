@@ -1,0 +1,454 @@
+/*---Google Fonts------*/
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap");
+/*----Common CSS---------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 27px;
+  color: #808080;
+}
+
+span, a {
+  display: inline-block;
+}
+
+ul {
+  list-style: none;
+}
+
+a, button {
+  text-decoration: none;
+  transition: all linear 0.3s;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  color: #090F1F;
+  font-weight: 400;
+  line-height: 27px;
+}
+
+/*----Container CSS---------*/
+.container {
+  max-width: 1290px;
+  margin: 0 auto;
+}
+
+/*----Theme btn CSS---------*/
+.theme-btn {
+  font-family: "Space Grotesk", sans-serif;
+  color: #090F1F;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 27px;
+  padding: 20px 30px;
+  border-radius: 50px;
+  background-color: #EEF6E7;
+}
+.theme-btn:hover {
+  color: #ffffff;
+  background-color: #83CD8F;
+}
+.theme-btn i {
+  margin-left: 10px;
+}
+.theme-btn.dark-btn {
+  background-color: #090F1F;
+  color: #ffffff;
+}
+.theme-btn.dark-btn:hover {
+  color: #ffffff;
+  background-color: #83CD8F;
+}
+.theme-btn.normal-btn {
+  padding: 0;
+  background-color: transparent;
+  margin: 0;
+}
+.theme-btn.normal-btn:hover {
+  color: #83CD8F;
+}
+
+/*----Heading One CSS---------*/
+.heading-one {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 80px;
+  line-height: 88px;
+  font-weight: 700;
+  color: #090F1F;
+}
+
+.heading-three {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 30px;
+  line-height: 38px;
+  font-weight: 700;
+  color: #090F1F;
+}
+
+.heading-four {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 25px;
+  line-height: 27px;
+  font-weight: 700;
+  color: #090F1F;
+}
+
+/*----Section Title CSS---------*/
+.section-title {
+  padding-bottom: 60px;
+}
+.section-title .title {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 50px;
+  line-height: 55px;
+  font-weight: 700;
+  color: #090F1F;
+}
+
+/* Header section Start*/
+.header-section {
+  padding: 30px 0;
+}
+.header-section .header-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header-section .header-main nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+.header-section .header-main nav ul li a {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #090F1F;
+}
+.header-section .header-main nav ul li a:hover {
+  color: #83CD8F;
+}
+.header-section .header-main nav ul li a i {
+  font-size: 10px;
+  position: relative;
+  top: -2px;
+}
+
+/* Header section End*/
+/* Banner section Start*/
+.banner-section {
+  padding: 80px 0;
+  background-color: #FFFADE;
+}
+.banner-section .banner-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+.banner-section .banner-main .banner-text .title {
+  margin-bottom: 30px;
+}
+.banner-section .banner-main .banner-text p {
+  margin-bottom: 30px;
+}
+
+/* Banner section End*/
+/* Brands section Start*/
+.brands-section {
+  margin: 120px 0;
+}
+.brands-section .brands-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* Brands section End*/
+/* Country section Start*/
+.country-section {
+  padding-top: 120px;
+}
+.country-section .country-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+.country-section .country-main .country-item {
+  background: #EEF6E7;
+  border-radius: 20px;
+  width: 33%;
+  overflow: hidden;
+  transition: all linear 0.3s;
+}
+.country-section .country-main .country-item img {
+  width: 100%;
+}
+.country-section .country-main .country-item .text {
+  padding: 30px;
+}
+.country-section .country-main .country-item .text .theme-btn {
+  margin-top: 30px;
+}
+.country-section .country-main .country-item .text .title-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+}
+.country-section .country-main .country-item .text .title-box a {
+  color: #090F1F;
+}
+.country-section .country-main .country-item .text .title-box a:hover {
+  color: #83CD8F;
+}
+.country-section .country-main .country-item .text .title-box .price {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 25px;
+  line-height: 28px;
+  font-weight: 700;
+  color: #090F1F;
+}
+.country-section .country-main .country-item .text .title-box .price span {
+  color: #83CD8F;
+}
+.country-section .country-main .country-item:hover {
+  transform: translateY(10px);
+}
+
+/* Country section End*/
+/* Video section Start*/
+.video-section {
+  padding: 120px 0;
+}
+.video-section .container-fluid {
+  padding: 0 80px;
+}
+.video-section .container-fluid .video-image {
+  position: relative;
+}
+.video-section .container-fluid .video-image img {
+  width: 100%;
+}
+.video-section .container-fluid .video-image .video-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 157px;
+  height: 157px;
+  background: #83CD8F;
+  border-radius: 50%;
+  border: 0;
+  cursor: pointer;
+}
+.video-section .container-fluid .video-image .video-btn i {
+  font-size: 30px;
+  color: #090F1F;
+}
+.video-section .container-fluid .video-image .video-btn:hover {
+  background: #090F1F;
+}
+.video-section .container-fluid .video-image .video-btn:hover i {
+  color: #fff;
+}
+
+/* Video section End*/
+/* Blog section Start*/
+.blog-section {
+  padding-bottom: 120px;
+}
+.blog-section .section-title .title {
+  max-width: 550px;
+  margin: 0 auto;
+  text-align: center;
+}
+.blog-section .blog-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+.blog-section .blog-main .single-blog {
+  border-radius: 20px;
+  width: 33%;
+  border: 1px solid #E3E3E3;
+}
+.blog-section .blog-main .single-blog img {
+  width: 100%;
+}
+.blog-section .blog-main .single-blog .text {
+  padding: 30px;
+}
+.blog-section .blog-main .single-blog .text .blog-meta {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+.blog-section .blog-main .single-blog .text .blog-meta li {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  color: #2C3347;
+}
+.blog-section .blog-main .single-blog .text .blog-meta li i {
+  margin-right: 5px;
+}
+.blog-section .blog-main .single-blog .text .title a {
+  color: #090F1F;
+}
+.blog-section .blog-main .single-blog .text .title a:hover {
+  color: #83CD8F;
+}
+.blog-section .blog-main .single-blog .text .theme-btn {
+  margin-top: 30px;
+}
+
+/* Blog section End*/
+/* Footer section Start*/
+.footer-section {
+  background: #090F1F;
+  padding: 120px 0 30px 0;
+}
+.footer-section .footer-main {
+  display: flex;
+  justify-content: space-between;
+}
+.footer-section .footer-main .footer-widget .footer-title {
+  color: #ffffff;
+  padding-bottom: 30px;
+}
+.footer-section .footer-main .footer-widget .newsletter-form .input-group {
+  position: relative;
+}
+.footer-section .footer-main .footer-widget .newsletter-form .input-group .input-mail {
+  width: 360px;
+  height: 50px;
+  background: #151B2A;
+  border-radius: 50px;
+  padding-left: 30px;
+  border: 1px solid transparent;
+  color: #ffffff;
+  font-size: 16px;
+}
+.footer-section .footer-main .footer-widget .newsletter-form .input-group .input-mail:focus {
+  border-color: #83CD8F;
+  color: #ffffff;
+}
+.footer-section .footer-main .footer-widget .newsletter-form .input-group .input-mail::placeholder {
+  color: #ffffff;
+  font-size: 14px;
+}
+.footer-section .footer-main .footer-widget .newsletter-form .input-group .btn-sbmit {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60px;
+  height: 50px;
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 50px;
+  font-size: 18px;
+  border: 0;
+  background: #FED500;
+  cursor: pointer;
+  transition: all linear 0.3s;
+}
+.footer-section .footer-main .footer-widget .newsletter-form .input-group .btn-sbmit:hover {
+  background: #83CD8F;
+}
+.footer-section .footer-main .footer-widget .social-icon {
+  margin-top: 30px;
+}
+.footer-section .footer-main .footer-widget .social-icon ul li {
+  display: inline-block;
+  margin-right: 10px;
+}
+.footer-section .footer-main .footer-widget .social-icon ul li a {
+  background: #151B2A;
+  color: #FED500;
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+}
+.footer-section .footer-main .footer-widget .link li {
+  margin-bottom: 20px;
+}
+.footer-section .footer-main .footer-widget .link li:last-child {
+  margin-bottom: 0;
+}
+.footer-section .footer-main .footer-widget .link li a {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  line-height: 27px;
+  font-weight: 400;
+  color: #ffffff;
+  opacity: 0.8;
+}
+.footer-section .footer-main .footer-widget .link li a:hover {
+  opacity: 1;
+}
+.footer-section .footer-main .footer-widget .address-widget {
+  margin-bottom: 35px;
+}
+.footer-section .footer-main .footer-widget .address-widget .heading-four {
+  color: #ffffff;
+}
+.footer-section .footer-main .footer-widget .address-widget .heading-four a {
+  color: #ffffff;
+}
+.footer-section .footer-main .footer-widget .address-widget .heading-four a:hover {
+  color: #83CD8F;
+}
+.footer-section .footer-main .footer-widget .address-widget .label {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  line-height: 27px;
+  font-weight: 400;
+  color: #ffffff;
+  opacity: 0.8;
+  padding-bottom: 10px;
+}
+.footer-section .footer-copyright {
+  margin-top: 120px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+.footer-section .footer-copyright .copyright-main {
+  padding-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer-section .footer-copyright .copyright-main .copyright-text p {
+  color: #ffffff;
+  opacity: 0.8;
+}
+.footer-section .footer-copyright .copyright-main .copyright-menu ul li {
+  display: inline-block;
+  margin-left: 30px;
+}
+.footer-section .footer-copyright .copyright-main .copyright-menu ul li a {
+  color: #ffffff;
+  opacity: 0.8;
+}
+.footer-section .footer-copyright .copyright-main .copyright-menu ul li a:hover {
+  opacity: 1;
+}
+
+/* Footer section End*/
+
+/*# sourceMappingURL=style.css.map */

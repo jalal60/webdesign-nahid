@@ -1,0 +1,115 @@
+@import "../variables/variables";
+/*---Google Fonts------*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap');
+/*----Common CSS---------*/
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+}
+p{
+    font-family: $font-inter;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    color: $gray-color;
+}
+span,a{
+    display: inline-block;
+}
+ul{
+    list-style: none;
+}
+a,button{
+    text-decoration: none;
+    transition: all linear 0.3s;
+}
+body{
+    font-family: $font-inter;
+    font-size: 18px;
+    color: $black-color;
+    font-weight: 400;
+    line-height: 27px;
+}
+
+/*----Container CSS---------*/
+.container{
+    max-width: 1290px;
+    margin: 0 auto;
+}
+
+/*----Theme btn CSS---------*/
+.theme-btn{
+    font-family: $font-space;
+    color: $black-color;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 27px;
+    padding: 20px 30px;
+    border-radius: 50px;
+    background-color: $bg-color1;
+    &:hover{
+        color: $white-color;
+        background-color: $primary-color;
+    }
+    i{
+        margin-left: 10px;
+    }
+    &.dark-btn{
+        background-color: $black-color;
+        color: $white-color;
+        &:hover{
+        color: $white-color;
+        background-color: $primary-color;
+        }
+    }
+    &.normal-btn{
+        padding: 0;
+        background-color: transparent;
+        margin: 0;
+         &:hover{
+        color: $primary-color;
+        }
+    }
+}
+
+
+/*----Heading One CSS---------*/
+.heading-one{
+    font-family: $font-space;
+    font-size: 80px;
+    line-height: 88px;
+    font-weight: 700;
+    color: $black-color;
+}
+.heading-three{
+    font-family: $font-space;
+    font-size: 30px;
+    line-height: 38px;
+    font-weight: 700;
+    color: $black-color;
+}
+.heading-four{
+    font-family: $font-space;
+    font-size: 25px;
+    line-height: 27px;
+    font-weight: 700;
+    color: $black-color;
+}
+
+
+/*----Section Title CSS---------*/
+.section-title{
+      padding-bottom: 60px;
+    .title{
+        font-family: $font-space;
+        font-size: 50px;
+        line-height: 55px;
+        font-weight: 700;
+        color: $black-color;
+    }
+}

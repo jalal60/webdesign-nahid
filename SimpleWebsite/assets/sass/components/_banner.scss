@@ -1,0 +1,20 @@
+/* Banner section Start*/
+.banner-section{
+    padding: 80px 0;
+    background-color: $bg-color2;
+    .banner-main{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 30px;
+        .banner-text{
+            .title{
+                margin-bottom: 30px;
+            }
+            p{
+                margin-bottom: 30px;
+            }
+        }
+    }
+}
+/* Banner section End*/
